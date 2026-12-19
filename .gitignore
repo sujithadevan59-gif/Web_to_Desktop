@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and logs
+.env
+.env.*
+!.env.example
+*.log
+
+# Generated automation output
+output/
+
+# Local editor and operating system files
+.idea/
+Thumbs.db
+Desktop.ini
