@@ -82,6 +82,10 @@ hyperlinked only when its full HTTP(S) address is present in the copied text.
 price. It is still created with headings if the page text contains no
 recognized offers.
 
+### Excel Output Preview
+
+![Samsung TV research Excel output](screenshots/Samsung_TV_Research_Screenshot.png)
+
 ## Module Overview
 
 - `main.py` — menu and workflow coordination.
@@ -123,3 +127,5 @@ recognized offers.
 
 PyAutoGUI is configured with its failsafe enabled. If automation behaves
 unexpectedly, move the mouse pointer to a screen corner to trigger the failsafe.
+
+
